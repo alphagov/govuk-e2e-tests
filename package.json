@@ -13,7 +13,7 @@
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-playwright": "^2.12.2",
+    "eslint-plugin-playwright": "^2.12.3",
     "globals": "^17.15.0",
     "prettier": "3.10.2"
   },
